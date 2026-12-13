@@ -1,0 +1,6 @@
+.env
+*.session
+*.session-journal
+control_center.db
+__pycache__/
+.venv/
